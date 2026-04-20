@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>omnichatty</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>omnichatty</h1>
+    <span id="status">connecting…</span>
+    <button id="refresh" type="button">refresh tabs</button>
+  </header>
+  <main>
+    <form id="composer">
+      <textarea id="input" rows="3" placeholder="Broadcast a prompt to every connected provider…  (⌘/Ctrl + Enter to send)"></textarea>
+      <button type="submit">Send to all</button>
+    </form>
+    <div id="grid"></div>
+  </main>
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
